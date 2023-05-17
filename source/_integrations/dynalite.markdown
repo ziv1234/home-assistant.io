@@ -37,7 +37,7 @@ Additionally, each area can have one or more presets that determine the behavior
 
 ## Configuration
 
-Since Philips Dynalite has virtually no auto-discover capabilities, it needs to be configured via the `configuration.yaml` file:
+Since Philips Dynalite has virtually no auto-discover capabilities, it needs to be added via the UI and then configured via the Dynalite panel on the home screen. Note that the panel is only shown to admin users:
 
 ```yaml
 # Example configuration.yaml entry
